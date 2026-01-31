@@ -1,0 +1,8 @@
+import buildVars
+from addonPackager import packAddon
+
+packAddon(
+    addon_info=buildVars.addon_info,
+    srcDir="addon",
+    outFile="ipInfo.nvda-addon"
+)
